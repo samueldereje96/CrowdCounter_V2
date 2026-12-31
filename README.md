@@ -2,6 +2,10 @@
 
 Count people in a camera feed, record occupancy in SQLite, and watch changes in a Streamlit dashboard. The camera view also simulates room temperature and an AC response. Every ten seconds the app sends a summary to an n8n webhook.
 
+![Streamlit dashboard with current, average and peak counts, temperature, AC state and two time series](docs/images/dashboard.png)
+
+This dashboard uses simulated readings. At the last interval, the count is two and the temperature is 23.2°C. The dashboard shows AC off because the slider is at 26°C.
+
 ## Run the camera
 
 Use Python 3.11 with a desktop display. From the repository root, create a virtual environment with `python -m venv .venv`. Activate it with `.venv\Scripts\Activate.ps1` in PowerShell or `source .venv/bin/activate` on macOS or Linux.
